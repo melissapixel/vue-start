@@ -2,6 +2,7 @@
   import Task1 from './syntax/Task01_CardUser.vue'
   import Task2 from './syntax/Task02_Counter.vue'
   import Task3 from './syntax/Task03_MiniListProducts.vue'
+  import Task4 from './syntax/Task04_DynamicStyles.vue'
 </script>
 
 <template>
@@ -22,6 +23,11 @@
       <h2>Задание 3: Мини-список покупок</h2>
       <Task3 />
     </section>
+
+    <section>
+      <Task4 />
+    </section>
+    
 
   </main>
 </template>
