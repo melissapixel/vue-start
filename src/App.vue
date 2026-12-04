@@ -1,6 +1,7 @@
 <script setup>
   import Task1 from './syntax/Task01_CardUser.vue'
   import Task2 from './syntax/Task02_Counter.vue'
+  import Task3 from './syntax/Task03_MiniListProducts.vue'
 </script>
 
 <template>
@@ -15,6 +16,11 @@
     <section>
       <h2>Задание 2: Cчётчик c секpeтным cообщением</h2>
       <Task2 />
+    </section>
+
+    <section>
+      <h2>Задание 3: Мини-список покупок</h2>
+      <Task3 />
     </section>
 
   </main>
