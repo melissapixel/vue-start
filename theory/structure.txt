@@ -1,0 +1,120 @@
+my-vue-project/
+│
+├── 📄 index.html                 # Точка входа (HTML)
+├── 📄 package.json               # Зависимости и скрипты
+├── 📄 vite.config.js             # Настройки Vite
+├── 📄 .env                       # Переменные окружения (API_URL и т.д.)
+├── 📄 .gitignore                 # Что не коммитить в Git
+│
+├── 📁 public/                    # Статические файлы (не обрабатываются Vite)
+│   ├── favicon.ico
+│   └── robots.txt
+│
+└── 📁 src/                       # 🎯 ВСЁ ПРИЛОЖЕНИЕ ЖИВЁТ ЗДЕСЬ
+    │
+    ├── 📄 main.js                # Точка входа JS (создаёт Vue app)
+    ├── 📄 App.vue                # Корневой компонент
+    │
+    ├── 📁 assets/                # 🎨 Ресурсы (обрабатываются Vite)
+    │   ├── 📁 images/            # Картинки
+    │   ├── 📁 fonts/             # Шрифты
+    │   └── 📁 styles/            # Глобальные стили
+    │       ├── main.scss         # Главный файл стилей
+    │       ├── _variables.scss   # Переменные (цвета, отступы)
+    │       └── _mixins.scss      # Миксины
+    │
+    ├── 📁 components/            # 🧩 Переиспользуемые компоненты
+    │   ├── 📁 ui/                # Базовые UI-элементы (кнопки, инпуты)
+    │   │   ├── BaseButton.vue
+    │   │   ├── BaseInput.vue
+    │   │   └── BaseModal.vue
+    │   │
+    │   ├── 📁 layout/            # Компоненты разметки (шапка, подвал, сайдбар)
+    │   │   ├── AppHeader.vue
+    │   │   ├── AppFooter.vue
+    │   │   └── AppSidebar.vue
+    │   │
+    │   └── 📁 business/          # Бизнес-компоненты (карточки, списки)
+    │       ├── ProductCard.vue
+    │       └── UserList.vue
+    │
+    ├── 📁 views/                 # 📄 Страницы приложения (роуты)
+    │   ├── HomePage.vue          # / (главная)
+    │   ├── AboutPage.vue         # /about
+    │   ├── ProductsPage.vue      # /products
+    │   └── 📁 products/          # Страницы, связанные с продуктами
+    │       ├── ProductListPage.vue
+    │       └── ProductDetailPage.vue
+    │
+    ├── 📁 router/                # 🗺️ Маршрутизация
+    │   └── index.js              # Настройка Vue Router
+    │
+    ├── 📁 stores/                # 🏪 Глобальное состояние (Pinia)
+    │   ├── user.js               # Состояние пользователя
+    │   ├── cart.js               # Корзина
+    │   └── products.js           # Продукты
+    │
+    ├── 📁 composables/           # 🔧 Переиспользуемая логика (Composition API)
+    │   ├── useAuth.js            # Логика авторизации
+    │   ├── useApi.js             # Работа с API
+    │   └── useLocalStorage.js    # Работа с localStorage
+    │
+    ├── 📁 services/              # 🌐 Работа с внешними API
+    │   ├── 📁 api/               # Конфигурация API
+    │   │   └── client.js         # Axios instance или fetch wrapper
+    │   │
+    │   └── 📁 modules/           # API-методы по доменам
+    │       ├── auth.js           # POST /login, POST /register
+    │       ├── products.js       # GET /products, GET /products/:id
+    │       └── users.js          # GET /users, PUT /users/:id
+    │
+    ├── 📁 utils/                 # 🛠️ Утилиты и хелперы
+    │   ├── formatters.js         # Форматирование дат, чисел
+    │   ├── validators.js         # Валидация форм
+    │   └── constants.js          # Константы приложения
+    │
+    └── 📁 types/                 # 📝 Типы (если TypeScript)
+        ├── user.d.ts
+        ├── product.d.ts
+        └── api.d.ts
+
+
+
+
+----------------------------------------------------------
+
+
+1. Router видит URL /products
+   ↓
+2. Загружает views/ProductsPage.vue
+   ↓
+3. Страница использует:
+   - components/layout/AppHeader.vue (шапка)
+   - components/business/ProductCard.vue (карточки товаров)
+   ↓
+4. ProductCard получает данные из:
+   - stores/products.js (глобальное состояние)
+   ↓
+5. Store products.js загружает данные через:
+   - services/modules/products.js (API-запрос)
+   ↓
+6. API-запрос использует:
+   - services/api/client.js (настроенный axios)
+   ↓
+7. Данные приходят с бэкенда → store обновляется → компоненты перерисовываются
+
+
+
+
+
+----------------------
+
+
+🚀 Когда добавлять эти папки?
+Не создавай всё сразу! Добавляй по мере необходимости:
+
+    Сначала: components/, views/, router/
+    Когда появится API: services/
+    Когда нужна глобальная логика: stores/
+    Когда код повторяется: composables/, utils/
+    Когда проект большой: подпапки в components/
