@@ -1,0 +1,12 @@
+services:
+  web:
+    build: .
+    ports:
+      - "5173:5173"
+    volumes:
+      - .:/app                        # код с хоста
+      - node_modules:/app/node_modules # зависимости живут в контейнере
+    command: sh -c "pnpm install && pnpm dev --host 0.0.0.0"
+
+volumes:
+  node_modules:
