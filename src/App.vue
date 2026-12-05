@@ -5,8 +5,9 @@
   import Task4 from './syntax/Task04_DynamicStyles.vue'
   import Task5 from './syntax/Task05_ShowDesc.vue'
   import Task6 from './syntax/Task06_MiniListHobbies.vue'
-</script>
+  import Task7 from './syntax/Task07_Greeting.vue'
 
+</script>
 <template>
   <main>
     <h1>My Vue learning assignments.</h1>
@@ -36,6 +37,10 @@
 
     <section>
       <Task6 />
+    </section>
+
+    <section>
+      <Task7 />
     </section>
 
   </main>
