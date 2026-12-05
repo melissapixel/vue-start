@@ -3,6 +3,7 @@
   import Task2 from './syntax/Task02_Counter.vue'
   import Task3 from './syntax/Task03_MiniListProducts.vue'
   import Task4 from './syntax/Task04_DynamicStyles.vue'
+  import Task5 from './syntax/Task05_ShowDesc.vue'
 </script>
 
 <template>
@@ -28,6 +29,9 @@
       <Task4 />
     </section>
     
+    <section>
+      <Task5 />
+    </section>
 
   </main>
 </template>
