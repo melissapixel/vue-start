@@ -6,6 +6,7 @@
   import Task5 from './syntax/Task05_ShowDesc.vue'
   import Task6 from './syntax/Task06_MiniListHobbies.vue'
   import Task7 from './syntax/Task07_Greeting.vue'
+  import Task8 from './syntax/Task08_CoffeeCalculator.vue'
 
 </script>
 <template>
@@ -41,6 +42,10 @@
 
     <section>
       <Task7 />
+    </section>
+
+    <section>
+      <Task8 />
     </section>
 
   </main>
