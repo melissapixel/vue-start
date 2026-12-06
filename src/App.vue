@@ -9,7 +9,7 @@
   import Task8 from './syntax/Task08_CoffeeCalculator.vue'
   import Task9 from './syntax/Task09_UserProfile.vue'
   import Task10 from './syntax/Task10_ShoppingCart.vue'
-
+  import Task11 from './syntax/Task11_CounterHistory.vue'
 </script>
 <template>
   <main>
@@ -56,6 +56,10 @@
 
     <section>
       <Task10 />
+    </section>
+
+    <section>
+      <Task11 />
     </section>
 
   </main>
