@@ -10,6 +10,7 @@
   import Task9 from './syntax/Task09_UserProfile.vue'
   import Task10 from './syntax/Task10_ShoppingCart.vue'
   import Task11 from './syntax/Task11_CounterHistory.vue'
+  import Task12 from './syntax/Task12_AutosaveToLocalStorage.vue'
 </script>
 <template>
   <main>
@@ -60,6 +61,10 @@
 
     <section>
       <Task11 />
+    </section>
+
+    <section>
+      <Task12 />
     </section>
 
   </main>
