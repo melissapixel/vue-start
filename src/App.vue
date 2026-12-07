@@ -12,6 +12,7 @@
   import Task11 from './syntax/Task11_CounterHistory.vue'
   import Task12 from './syntax/Task12_AutosaveToLocalStorage.vue'
   import Task13 from './syntax/Task13_PromocodeVerification.vue'
+  import Task14 from './syntax/Task14_ComponentLifetimeStopwatch.vue'
 </script>
 <template>
   <main>
@@ -70,6 +71,10 @@
 
     <section>
       <Task13/>
+    </section>
+
+    <section>
+      <Task14/>
     </section>
 
   </main>
