@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- Голова -->
+  <ellipse cx="100" cy="110" rx="50" ry="45" fill="#000000"/>
+  
+  <!-- Уши -->
+  <path d="M 60 80 L 50 40 L 75 70 Z" fill="#000000"/>
+  <path d="M 140 80 L 150 40 L 125 70 Z" fill="#000000"/>
+  
+  <!-- Внутренние уши -->
+  <path d="M 63 75 L 57 50 L 72 68 Z" fill="#1a1a1a"/>
+  <path d="M 137 75 L 143 50 L 128 68 Z" fill="#1a1a1a"/>
+  
+  <!-- Глаза -->
+  <ellipse cx="80" cy="105" rx="8" ry="12" fill="#4ade80"/>
+  <ellipse cx="120" cy="105" rx="8" ry="12" fill="#4ade80"/>
+  
+  <!-- Зрачки -->
+  <ellipse cx="80" cy="105" rx="3" ry="10" fill="#000000"/>
+  <ellipse cx="120" cy="105" rx="3" ry="10" fill="#000000"/>
+  
+  <!-- Нос -->
+  <path d="M 100 120 L 95 125 L 105 125 Z" fill="#ff6b9d"/>
+  
+  <!-- Рот -->
+  <path d="M 100 125 Q 95 130 90 128" stroke="#000000" stroke-width="1.5" fill="none"/>
+  <path d="M 100 125 Q 105 130 110 128" stroke="#000000" stroke-width="1.5" fill="none"/>
+  
+  <!-- Усы -->
+  <line x1="65" y1="115" x2="45" y2="112" stroke="#333333" stroke-width="1"/>
+  <line x1="65" y1="118" x2="45" y2="120" stroke="#333333" stroke-width="1"/>
+  <line x1="135" y1="115" x2="155" y2="112" stroke="#333333" stroke-width="1"/>
+  <line x1="135" y1="118" x2="155" y2="120" stroke="#333333" stroke-width="1"/>
+</svg>
