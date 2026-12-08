@@ -15,6 +15,7 @@
   import Task14 from './syntax/Task14_ComponentLifetimeStopwatch.vue'
   import Task15 from './syntax/Task15_WindowWidthTracker.vue'
   import Task16 from './syntax/Task16_ChatWithAutoScroll.vue'
+  import Task17 from './syntax/Task17_FormWithoutPageReload.vue'
 </script>
 <template>
   <main>
@@ -85,6 +86,10 @@
 
     <section>
       <Task16/>
+    </section>
+
+    <section>
+      <Task17/>
     </section>
 
   </main>
