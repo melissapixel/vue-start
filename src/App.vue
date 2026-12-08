@@ -20,6 +20,7 @@
   import Task19 from './syntax/Task19_KeyboardShortcuts.vue'
   import Task20 from './syntax/Task20_OnetimeBonus.vue'
   import Task21 from './syntax/Task21_ClickOnlyBackground.vue'
+  import Task22 from './syntax/Task22_ComboModifiers.vue'
 </script>
 <template>
   <main>
@@ -110,6 +111,10 @@
   
     <section>
       <Task21/>
+    </section>
+
+    <section>
+      <Task22/>
     </section>
 
   </main>
