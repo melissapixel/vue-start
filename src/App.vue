@@ -17,6 +17,7 @@
   import Task16 from './syntax/Task16_ChatWithAutoScroll.vue'
   import Task17 from './syntax/Task17_FormWithoutPageReload.vue'
   import Task18 from './syntax/Task18_FavoriteButton.vue'
+  import Task19 from './syntax/Task19_KeyboardShortcuts.vue'
 </script>
 <template>
   <main>
@@ -95,6 +96,10 @@
 
     <section>
       <Task18/>
+    </section>
+
+    <section>
+      <Task19/>
     </section>
 
   </main>
