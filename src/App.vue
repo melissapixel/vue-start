@@ -14,6 +14,7 @@
   import Task13 from './syntax/Task13_PromocodeVerification.vue'
   import Task14 from './syntax/Task14_ComponentLifetimeStopwatch.vue'
   import Task15 from './syntax/Task15_WindowWidthTracker.vue'
+  import Task16 from './syntax/Task16_ChatWithAutoScroll.vue'
 </script>
 <template>
   <main>
@@ -80,6 +81,10 @@
 
     <section>
       <Task15/>
+    </section>
+
+    <section>
+      <Task16/>
     </section>
 
   </main>
