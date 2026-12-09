@@ -1,20 +1,6 @@
 <script setup>
-  import { ref } from 'vue'
   import { now } from '../utils/date.js'
-
-  const count = ref(0);
-
-  function increment() {
-    count.value++;
-  }
-
-  function decrement() {
-    count.value--;
-  }
-
-  function reset() {
-    count.value = 0;
-  }
+  import { count, increment, decrement, reset } from "../hooks/counter.js"
 </script>
 
 <template>
