@@ -22,6 +22,7 @@
   import Task21 from './syntax/Task21_ClickOnlyBackground.vue'
   import Task22 from './syntax/Task22_ComboModifiers.vue'
   import Task23 from './syntax/Task23_FormUserProfile.vue'
+  import Task24 from './syntax/Task24_ShoppingCart.vue'
 </script>
 <template>
   <main>
@@ -121,6 +122,11 @@
     <section>
       <Task23/>
     </section>
+
+    <section>
+      <Task24/>
+    </section>
+
 
   </main>
 </template>
