@@ -1,5 +1,6 @@
 <script setup>
   import { ref } from 'vue'
+  import { now } from '../utils/date.js'
 
   const count = ref(0);
 
@@ -26,6 +27,8 @@
     <button type="button" @click="increment">+</button>
     <button type="button" @click="reset">Reset</button>
   </div>
+
+  <p>{{ now }}</p>
 </template>
 
 <style scoped>
