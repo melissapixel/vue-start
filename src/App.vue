@@ -21,6 +21,7 @@
   import Task20 from './syntax/Task20_OnetimeBonus.vue'
   import Task21 from './syntax/Task21_ClickOnlyBackground.vue'
   import Task22 from './syntax/Task22_ComboModifiers.vue'
+  import Task23 from './syntax/Task23_FormUserProfile.vue'
 </script>
 <template>
   <main>
@@ -115,6 +116,10 @@
 
     <section>
       <Task22/>
+    </section>
+
+    <section>
+      <Task23/>
     </section>
 
   </main>
