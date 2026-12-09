@@ -1,6 +1,8 @@
 <script setup>
   import { ref } from 'vue'
-  const hobbies = ref(["Reading", "Hiking", "Photography", "Gaming", "Cooking"]);
+
+  import { hobbies } from "../data/hobbies.js"
+
   const newHobby = ref("");
 
   function addHobby() {
