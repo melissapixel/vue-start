@@ -27,6 +27,7 @@
   import Task26 from './syntax/Task26_TemperatureConverter.vue'
   import Task27 from './syntax/Task27_Badge.vue'
   import Task28 from './syntax/Task28_IconButton.vue'
+  import Task29 from './syntax/Task29_NotificationButton.vue'
 </script>
 <template>
   <main>
@@ -145,6 +146,10 @@
 
     <section>
       <Task28/>
+    </section>
+
+    <section>
+      <Task29/>
     </section>
 
   </main>
