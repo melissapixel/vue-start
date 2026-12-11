@@ -26,6 +26,7 @@
   import Task25 from './syntax/Task25_GameSettings.vue'
   import Task26 from './syntax/Task26_TemperatureConverter.vue'
   import Task27 from './syntax/Task27_Badge.vue'
+  import Task28 from './syntax/Task28_IconButton.vue'
 </script>
 <template>
   <main>
@@ -140,6 +141,10 @@
 
     <section>
       <Task27/>
+    </section>
+
+    <section>
+      <Task28/>
     </section>
 
   </main>
