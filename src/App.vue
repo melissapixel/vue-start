@@ -25,6 +25,7 @@
   import Task24 from './syntax/Task24_ShoppingCart.vue'
   import Task25 from './syntax/Task25_GameSettings.vue'
   import Task26 from './syntax/Task26_TemperatureConverter.vue'
+  import Task27 from './syntax/Task27_Badge.vue'
 </script>
 <template>
   <main>
@@ -137,6 +138,9 @@
       <Task26/>
     </section>
 
+    <section>
+      <Task27/>
+    </section>
 
   </main>
 </template>
