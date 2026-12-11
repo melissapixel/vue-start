@@ -28,6 +28,7 @@
   import Task27 from './syntax/Task27_Badge.vue'
   import Task28 from './syntax/Task28_IconButton.vue'
   import Task29 from './syntax/Task29_NotificationButton.vue'
+  import Task30 from './syntax/Task30_ColorPicker.vue'
 </script>
 <template>
   <main>
@@ -150,6 +151,10 @@
 
     <section>
       <Task29/>
+    </section>
+
+    <section>
+      <Task30/>
     </section>
 
   </main>
