@@ -31,6 +31,7 @@
   import Task30 from './syntax/Task30_ColorPicker.vue'
   import Task31 from './syntax/Task31_ProductList.vue'
   import Task32 from './syntax/Task32_Counter.vue'
+  import Task33 from './syntax/Task33_ModalWindow.vue'
 </script>
 <template>
   <main>
@@ -165,6 +166,10 @@
 
     <section>
       <Task32/>
+    </section>
+
+    <section>
+      <Task33/>
     </section>
 
   </main>
