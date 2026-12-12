@@ -32,6 +32,7 @@
   import Task31 from './syntax/Task31_ProductList.vue'
   import Task32 from './syntax/Task32_Counter.vue'
   import Task33 from './syntax/Task33_ModalWindow.vue'
+  import Task34 from './syntax/Task34_StarRating.vue'
 </script>
 <template>
   <main>
@@ -170,6 +171,10 @@
 
     <section>
       <Task33/>
+    </section>
+
+    <section>
+      <Task34/>
     </section>
 
   </main>
