@@ -1,8 +1,13 @@
 <script setup>
+  import { ref } from 'vue'
+
   import ColorPicker from '@/components/ColorPicker.vue'
+  import ColorPreview from '@/components/ColorPreview.vue';
+
+  const currentColor = ref("")
 
   function printColor(color) {
-    console.log(color)
+    currentColor.value = color
   }
 </script>
 
@@ -28,6 +33,7 @@
   </div>
   <div class="container">
     <ColorPicker @color-selected="printColor"/>
+    <ColorPreview :color="currentColor"/>
   </div>
 </template>
 
