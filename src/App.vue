@@ -30,6 +30,7 @@
   import Task29 from './syntax/Task29_NotificationButton.vue'
   import Task30 from './syntax/Task30_ColorPicker.vue'
   import Task31 from './syntax/Task31_ProductList.vue'
+  import Task32 from './syntax/Task32_Counter.vue'
 </script>
 <template>
   <main>
@@ -160,6 +161,10 @@
 
     <section>
       <Task31/>
+    </section>
+
+    <section>
+      <Task32/>
     </section>
 
   </main>
