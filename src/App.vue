@@ -34,6 +34,7 @@
   import Task33 from './syntax/Task33_ModalWindow.vue'
   import Task34 from './syntax/Task34_StarRating.vue'
   import Task35 from './syntax/Task35_WrapperComponent.vue'
+  import Task36 from './syntax/Task36_CustomInput.vue'
 </script>
 <template>
   <main>
@@ -180,6 +181,10 @@
 
     <section>
       <Task35/>
+    </section>
+
+    <section>
+      <Task36/>
     </section>
 
   </main>
