@@ -35,6 +35,7 @@
   import Task34 from './syntax/Task34_StarRating.vue'
   import Task35 from './syntax/Task35_WrapperComponent.vue'
   import Task36 from './syntax/Task36_CustomInput.vue'
+  import Task37 from './syntax/Task37_VModelInput.vue'
 </script>
 <template>
   <main>
@@ -185,6 +186,10 @@
 
     <section>
       <Task36/>
+    </section>
+
+    <section>
+      <Task37/>
     </section>
 
   </main>
