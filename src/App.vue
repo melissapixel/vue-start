@@ -41,6 +41,7 @@
   import Task40 from './syntax/Task40_ToggleSwitch.vue'
   import Task41 from './syntax/Task41_RadioGroup.vue'
   import Task42 from './syntax/Task42_DefaultSlot.vue'
+  import Task43 from './syntax/Task43_NamedSlots.vue'
 </script>
 <template>
   <main>
@@ -215,6 +216,10 @@
 
     <section>
       <Task42/>
+    </section>
+
+    <section>
+      <Task43/>
     </section>
 
   </main>
