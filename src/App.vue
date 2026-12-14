@@ -37,6 +37,7 @@
   import Task36 from './syntax/Task36_CustomInput.vue'
   import Task37 from './syntax/Task37_VModelInput.vue'
   import Task38 from './syntax/Task38_NamedInput.vue'
+  import Task39 from './syntax/Task39_UserCard.vue'
 </script>
 <template>
   <main>
@@ -195,6 +196,10 @@
 
     <section>
       <Task38/>
+    </section>
+
+    <section>
+      <Task39/>
     </section>
 
   </main>
