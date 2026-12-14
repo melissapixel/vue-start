@@ -38,6 +38,7 @@
   import Task37 from './syntax/Task37_VModelInput.vue'
   import Task38 from './syntax/Task38_NamedInput.vue'
   import Task39 from './syntax/Task39_UserCard.vue'
+  import Task40 from './syntax/Task40_ToggleSwitch.vue'
 </script>
 <template>
   <main>
@@ -200,6 +201,10 @@
 
     <section>
       <Task39/>
+    </section>
+
+    <section>
+      <Task40/>
     </section>
 
   </main>
