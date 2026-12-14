@@ -43,6 +43,7 @@
   import Task42 from './syntax/Task42_DefaultSlot.vue'
   import Task43 from './syntax/Task43_NamedSlots.vue'
   import Task44 from './syntax/Task44_ScopedSlots.vue'
+  import Task45 from './syntax/Task45_SmartSearch.vue'
 </script>
 <template>
   <main>
@@ -225,6 +226,10 @@
 
     <section>
       <Task44/>
+    </section>
+
+    <section>
+      <Task45/>
     </section>
 
   </main>
