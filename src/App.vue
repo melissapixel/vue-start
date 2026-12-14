@@ -42,6 +42,7 @@
   import Task41 from './syntax/Task41_RadioGroup.vue'
   import Task42 from './syntax/Task42_DefaultSlot.vue'
   import Task43 from './syntax/Task43_NamedSlots.vue'
+  import Task44 from './syntax/Task44_ScopedSlots.vue'
 </script>
 <template>
   <main>
@@ -220,6 +221,10 @@
 
     <section>
       <Task43/>
+    </section>
+
+    <section>
+      <Task44/>
     </section>
 
   </main>
