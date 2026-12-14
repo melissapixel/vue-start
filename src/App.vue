@@ -40,6 +40,7 @@
   import Task39 from './syntax/Task39_UserCard.vue'
   import Task40 from './syntax/Task40_ToggleSwitch.vue'
   import Task41 from './syntax/Task41_RadioGroup.vue'
+  import Task42 from './syntax/Task42_DefaultSlot.vue'
 </script>
 <template>
   <main>
@@ -210,6 +211,10 @@
 
     <section>
       <Task41/>
+    </section>
+
+    <section>
+      <Task42/>
     </section>
 
   </main>
