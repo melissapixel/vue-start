@@ -44,6 +44,7 @@
   import Task43 from './syntax/Task43_NamedSlots.vue'
   import Task44 from './syntax/Task44_ScopedSlots.vue'
   import Task45 from './syntax/Task45_SmartSearch.vue'
+  import TaskflowApp from './syntax/taskflow/TaskflowApp.vue'
 </script>
 <template>
   <main>
@@ -231,6 +232,10 @@
     <section>
       <Task45/>
     </section>
+
+    <div>
+      <TaskflowApp/>
+    </div>
 
   </main>
 </template>
