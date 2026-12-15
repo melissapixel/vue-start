@@ -15,6 +15,13 @@
   const deferredTasks = computed(() => {
     return tasks.value.filter(task => task.status === "deferred")
   })
+
+  function deleteTask(id) {
+    tasks.value = tasks.value.filter((task) => task.id !== id);
+  }
+  function editTask(id) {
+    console.log("it is edit", id)
+  }
 </script>
 
 <template>
@@ -22,10 +29,10 @@
 
   <div class="dashbroad">
 
-    <KanbanColumn title="Deferred" :tasks=deferredTasks></KanbanColumn>
-    <KanbanColumn title="To Do" :tasks=toDoTasks></KanbanColumn>
-    <KanbanColumn title="In Progress" :tasks=inProcessTasks></KanbanColumn>
-    <KanbanColumn title="Done" :tasks=doneTasks></KanbanColumn>
+    <KanbanColumn title="Deferred" :tasks=deferredTasks @delete-task="deleteTask" @edit-task="editTask"></KanbanColumn>
+    <KanbanColumn title="To Do" :tasks=toDoTasks @delete-task="deleteTask" @edit-task="editTask"></KanbanColumn>
+    <KanbanColumn title="In Progress" :tasks=inProcessTasks @delete-task="deleteTask" @edit-task="editTask"></KanbanColumn>
+    <KanbanColumn title="Done" :tasks=doneTasks @delete-task="deleteTask" @edit-task="editTask"></KanbanColumn>
 
   </div>
   

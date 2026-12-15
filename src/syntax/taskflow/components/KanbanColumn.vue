@@ -2,14 +2,14 @@
   import TaskCard from './TaskCard.vue';
 
   const props = defineProps(['title', 'tasks'])
-  const count = props.tasks.length
+
 </script>
 
 <template>
   <div class="column">
-    <h2 class="column_title">{{ title }} <span>{{ count }}</span></h2>
+    <h2 class="column_title">{{ title }}</h2>
       <ul class="column_list">
-        <TaskCard v-for="task in tasks" :key="task.id" :task="task" />
+        <TaskCard v-for="task in tasks" :key="task.id" :task="task" @delete-task="(id) => $emit('delete-task', id)" @edit-task="(id) => $emit('edit-task', id)"/>
       </ul>
   </div>
 </template>
