@@ -2,6 +2,7 @@
   
   import { tasks } from "./data/tasks.js"
   import KanbanColumn from './components/KanbanColumn.vue'
+  import FormTask from "./components/FormTask.vue";
 
   // const toDoTasks = computed(() => {
   //   return tasks.value.filter(task => task.status === "todo")
@@ -22,10 +23,21 @@
   function editTask(id) {
     console.log("it is edit", id)
   }
+  
+  function addTask(taskData) {
+    const task = {
+      id: Date.now(),
+      ...taskData,
+    }
+    tasks.value.push(task)
+  }
+
 </script>
 
 <template>
   <h1>TaskFlow</h1>
+
+  <FormTask @add-task="addTask"/>
 
   <div class="dashbroad">
 
