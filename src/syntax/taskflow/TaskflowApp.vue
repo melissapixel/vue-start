@@ -1,20 +1,20 @@
 <script setup>
-  import { computed } from 'vue'
+  
   import { tasks } from "./data/tasks.js"
   import KanbanColumn from './components/KanbanColumn.vue'
 
-  const toDoTasks = computed(() => {
-    return tasks.value.filter(task => task.status === "todo")
-  })
-  const inProcessTasks = computed(() => {
-    return tasks.value.filter(task => task.status === "in-progress")
-  })
-  const doneTasks = computed(() => {
-    return tasks.value.filter(task => task.status === "done")
-  })
-  const deferredTasks = computed(() => {
-    return tasks.value.filter(task => task.status === "deferred")
-  })
+  // const toDoTasks = computed(() => {
+  //   return tasks.value.filter(task => task.status === "todo")
+  // })
+  // const inProcessTasks = computed(() => {
+  //   return tasks.value.filter(task => task.status === "in-progress")
+  // })
+  // const doneTasks = computed(() => {
+  //   return tasks.value.filter(task => task.status === "done")
+  // })
+  // const deferredTasks = computed(() => {
+  //   return tasks.value.filter(task => task.status === "deferred")
+  // })
 
   function deleteTask(id) {
     tasks.value = tasks.value.filter((task) => task.id !== id);
@@ -29,10 +29,10 @@
 
   <div class="dashbroad">
 
-    <KanbanColumn title="Deferred" :tasks=deferredTasks @delete-task="deleteTask" @edit-task="editTask"></KanbanColumn>
-    <KanbanColumn title="To Do" :tasks=toDoTasks @delete-task="deleteTask" @edit-task="editTask"></KanbanColumn>
-    <KanbanColumn title="In Progress" :tasks=inProcessTasks @delete-task="deleteTask" @edit-task="editTask"></KanbanColumn>
-    <KanbanColumn title="Done" :tasks=doneTasks @delete-task="deleteTask" @edit-task="editTask"></KanbanColumn>
+    <KanbanColumn title="Deferred" :tasks=tasks statusType="deferred" @delete-task="deleteTask" @edit-task="editTask"></KanbanColumn>
+    <KanbanColumn title="To Do" :tasks=tasks statusType="todo" @delete-task="deleteTask" @edit-task="editTask"></KanbanColumn>
+    <KanbanColumn title="In Progress" :tasks=tasks statusType="in-progress" @delete-task="deleteTask" @edit-task="editTask"></KanbanColumn>
+    <KanbanColumn title="Done" :tasks=tasks statusType="done" @delete-task="deleteTask" @edit-task="editTask"></KanbanColumn>
 
   </div>
   
