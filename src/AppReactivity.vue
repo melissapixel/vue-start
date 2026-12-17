@@ -2,6 +2,7 @@
   import Task01 from './02_reactivity/Task01_RandomBehavior.vue';
   import Task02 from './02_reactivity/Task02_UserProfile.vue';
   import Task03 from './02_reactivity/Task03_ThemeToggle.vue';
+  import Task04 from './02_reactivity/Task04_SmartFormattingHelper.vue';
 </script>
 
 <template>
@@ -14,6 +15,9 @@
     </section>
     <section>
       <Task03/>
+    </section>
+    <section>
+      <Task04/>
     </section>
   </main>
 </template>
