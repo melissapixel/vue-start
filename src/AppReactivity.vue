@@ -1,0 +1,40 @@
+<script setup>
+  import Task01 from './02_reactivity/Task01_RandomBehavior.vue';
+</script>
+
+<template>
+  <main>
+    <section>
+      <Task01/>
+    </section>
+  </main>
+</template>
+
+<style>
+  main {
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  section {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      align-items: center;
+
+      background-color: #ffffff;
+      border-radius: 12px;
+      padding: 24px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+      border: 1px solid #eaeaea;
+    }
+  }
+  
+</style>
