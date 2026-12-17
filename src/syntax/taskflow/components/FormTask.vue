@@ -1,47 +1,59 @@
 <script setup>
-  import { reactive } from 'vue'
+  import { reactive, toRaw } from 'vue'
 
-  const emit = defineEmits(['add-task'])
+  const props = defineProps(['taskObj', 'mode'])  
+  const emit = defineEmits(['add-task', 'edit-task'])
 
+  const task = toRaw(props.taskObj)
 
   const form = reactive({
-    title: '',
-    desc: '',
-    status: 'todo',
-    priority: 'low',
+    title: task.title || '',
+    description: task.description || '',
+    status: task.status || 'todo',
+    priority: task.priority || 'low',
   })
 
   function addTask() {
     const taskData = {
       title: form.title,
-      desc: form.desc,
+      description: form.description,
       status: form.status,
       priority: form.priority,
     }
-
     emit('add-task', taskData)
+    resetForm()
+  }
 
+  function editTask() {
+    const taskData = {
+      id: task.id || '',
+      title: form.title,
+      description: form.description,
+      status: form.status,
+      priority: form.priority,
+    }
+    emit('edit-task', taskData)
     resetForm()
   }
 
   function resetForm() {
     form.title = ''
-    form.desc = ''
+    form.description = ''
     form.status = 'todo'
     form.priority = 'low'
   }
 </script>
 
 <template>
-  <form action="" @submit.prevent="addTask">
+  <form @submit.prevent="props.mode === 'create' ? addTask() : editTask()">
     <div class="form-group">
       <label for="title">Title</label>
       <input v-model.trim="form.title" name="title" type="text" placeholder="Title of Task"/>
     </div>
     
     <div class="form-group">
-      <label for="desc">Description</label>
-      <textarea v-model.trim="form.desc" name="desc" type="text" placeholder="Description of Task"/>
+      <label for="description">Description</label>
+      <textarea v-model.trim="form.description" name="description" placeholder="Description of Task"/>
     </div>
 
     <div class="form-group">
@@ -63,7 +75,9 @@
       </select>
     </div>
 
-    <div class="form-group"><button type="submit">Add Task</button></div>
+    <div class="form-group">
+      <button type="submit">{{ props.mode === "create" ? "Create" : "Edit" }}</button>
+    </div>
   
   </form>
 </template>
@@ -72,7 +86,7 @@
   form {
   display: grid;
   gap: 1.25rem;
-  max-width: 480px;
+  width: 600px;
   margin: 2rem auto;
   padding: 2rem;
   background: #ffffff;

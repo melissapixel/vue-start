@@ -1,8 +1,10 @@
 <script setup>
-  
+  import { ref } from 'vue'
+
   import { tasks } from "./data/tasks.js"
   import KanbanColumn from './components/KanbanColumn.vue'
   import FormTask from "./components/FormTask.vue";
+  import BaseModal from "./components/BaseModal.vue";
 
   // const toDoTasks = computed(() => {
   //   return tasks.value.filter(task => task.status === "todo")
@@ -17,13 +19,17 @@
   //   return tasks.value.filter(task => task.status === "deferred")
   // })
 
+  const isModalOpen = ref(false)
+  let currentTask = ref({})
+
   function deleteTask(id) {
     tasks.value = tasks.value.filter((task) => task.id !== id);
   }
   function editTask(id) {
-    console.log("it is edit", id)
+    currentTask = tasks.value.find((task) => task.id === id)
+    isModalOpen.value = true
   }
-  
+
   function addTask(taskData) {
     const task = {
       id: Date.now(),
@@ -32,12 +38,30 @@
     tasks.value.push(task)
   }
 
+  function updateTask(taskData) {
+    const index = tasks.value.findIndex(task => task.id === taskData.id);
+    if (index !== -1) {
+      tasks.value[index] = taskData;
+    }
+    isModalOpen.value = false
+  }
+
 </script>
 
 <template>
   <h1>TaskFlow</h1>
 
-  <FormTask @add-task="addTask"/>
+  <FormTask mode="create" :taskObj=currentTask @add-task="addTask"/>
+
+  <BaseModal v-model="isModalOpen" v-if="isModalOpen">
+    <template #header>
+      <h4>Edit this Task</h4>
+      <span @click="isModalOpen = false">X</span>
+    </template>
+    <template #default>
+      <FormTask mode="edit" :taskObj=currentTask @edit-task="updateTask"/>
+    </template>
+  </BaseModal>
 
   <div class="dashbroad">
 
