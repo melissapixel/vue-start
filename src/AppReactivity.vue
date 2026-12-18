@@ -3,6 +3,7 @@
   import Task02 from './02_reactivity/Task02_UserProfile.vue';
   import Task03 from './02_reactivity/Task03_ThemeToggle.vue';
   import Task04 from './02_reactivity/Task04_SmartFormattingHelper.vue';
+  import Task05 from './02_reactivity/Task05_EditingListItem.vue';
 </script>
 
 <template>
@@ -18,6 +19,9 @@
     </section>
     <section>
       <Task04/>
+    </section>
+    <section>
+      <Task05/>
     </section>
   </main>
 </template>
