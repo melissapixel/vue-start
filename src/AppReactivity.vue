@@ -5,6 +5,7 @@
   import Task04 from './02_reactivity/Task04_SmartFormattingHelper.vue';
   import Task05 from './02_reactivity/Task05_EditingListItem.vue';
   import Task06 from './02_reactivity/Task06_UseReactiveValue.vue';
+  import Task07 from './02_reactivity/Task07_OrderPlacement.vue';
 </script>
 
 <template>
@@ -26,6 +27,9 @@
     </section>
     <section>
       <Task06/>
+    </section>
+    <section>
+      <Task07/>
     </section>
   </main>
 </template>
