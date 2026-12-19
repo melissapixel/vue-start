@@ -7,6 +7,7 @@
   import Task06 from './02_reactivity/Task06_UseReactiveValue.vue';
   import Task07 from './02_reactivity/Task07_OrderPlacement.vue';
   import Task08 from './02_reactivity/Task08_Counter.vue';
+  import Task09 from './02_reactivity/Task09_CurrentTime.vue';
 </script>
 
 <template>
@@ -34,6 +35,9 @@
     </section>
     <section>
       <Task08/>
+    </section>
+    <section>
+      <Task09/>
     </section>
   </main>
 </template>
