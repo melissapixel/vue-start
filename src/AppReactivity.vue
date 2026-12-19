@@ -6,6 +6,7 @@
   import Task05 from './02_reactivity/Task05_EditingListItem.vue';
   import Task06 from './02_reactivity/Task06_UseReactiveValue.vue';
   import Task07 from './02_reactivity/Task07_OrderPlacement.vue';
+  import Task08 from './02_reactivity/Task08_Counter.vue';
 </script>
 
 <template>
@@ -30,6 +31,9 @@
     </section>
     <section>
       <Task07/>
+    </section>
+    <section>
+      <Task08/>
     </section>
   </main>
 </template>
