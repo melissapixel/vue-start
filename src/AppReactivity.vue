@@ -8,6 +8,7 @@
   import Task07 from './02_reactivity/Task07_OrderPlacement.vue';
   import Task08 from './02_reactivity/Task08_Counter.vue';
   import Task09 from './02_reactivity/Task09_CurrentTime.vue';
+  import Task10 from './02_reactivity/Task10_OnlineStatus.vue';
 </script>
 
 <template>
@@ -38,6 +39,9 @@
     </section>
     <section>
       <Task09/>
+    </section>
+    <section>
+      <Task10/>
     </section>
   </main>
 </template>
