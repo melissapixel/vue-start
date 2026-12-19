@@ -19,6 +19,7 @@ export default defineConfig({
   server: {
     host: true, // Разрешаем принимать запросы извне контейнера
     port: 5173, // Явно указываем порт
+    allowedHosts: ['.ngrok-free.dev'],
     watch: {
       usePolling: true, // Гарантируем, что Hot Reload будет работать через Docker volumes
     }
