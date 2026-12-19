@@ -10,6 +10,7 @@
   import Task09 from './02_reactivity/Task09_CurrentTime.vue';
   import Task10 from './02_reactivity/Task10_OnlineStatus.vue';
   import Task11 from './02_reactivity/Task11_Search.vue';
+  import Task12 from './02_reactivity/Task12_WindowSize.vue';
 </script>
 
 <template>
@@ -46,6 +47,9 @@
     </section>
     <section>
       <Task11/>
+    </section>
+    <section>
+      <Task12/>
     </section>
   </main>
 </template>
