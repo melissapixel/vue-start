@@ -11,6 +11,7 @@
   import Task10 from './02_reactivity/Task10_OnlineStatus.vue';
   import Task11 from './02_reactivity/Task11_Search.vue';
   import Task12 from './02_reactivity/Task12_WindowSize.vue';
+  import Task13 from './02_reactivity/Task13_ClickOutside.vue';
 </script>
 
 <template>
@@ -50,6 +51,9 @@
     </section>
     <section>
       <Task12/>
+    </section>
+    <section>
+      <Task13/>
     </section>
   </main>
 </template>
