@@ -12,6 +12,7 @@
   import Task11 from './02_reactivity/Task11_Search.vue';
   import Task12 from './02_reactivity/Task12_WindowSize.vue';
   import Task13 from './02_reactivity/Task13_ClickOutside.vue';
+  import Task14 from './02_reactivity/Task14_ToDoList.vue';
 </script>
 
 <template>
@@ -54,6 +55,9 @@
     </section>
     <section>
       <Task13/>
+    </section>
+    <section>
+      <Task14/>
     </section>
   </main>
 </template>
