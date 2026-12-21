@@ -14,6 +14,7 @@
   import Task13 from './02_reactivity/Task13_ClickOutside.vue';
   import Task14 from './02_reactivity/Task14_ToDoList.vue';
   import Task15 from './02_reactivity/Task15_Tabs.vue';
+  import Task16 from './02_reactivity/Task16_Accordion.vue';
 </script>
 
 <template>
@@ -62,6 +63,9 @@
     </section>
     <section>
       <Task15/>
+    </section>
+    <section>
+      <Task16/>
     </section>
   </main>
 </template>
