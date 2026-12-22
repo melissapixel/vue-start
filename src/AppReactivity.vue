@@ -15,6 +15,7 @@
   import Task14 from './02_reactivity/Task14_ToDoList.vue';
   import Task15 from './02_reactivity/Task15_Tabs.vue';
   import Task16 from './02_reactivity/Task16_Accordion.vue';
+  import Task17 from './02_reactivity/Task17_ModalDialog.vue';
 </script>
 
 <template>
@@ -66,6 +67,9 @@
     </section>
     <section>
       <Task16/>
+    </section>
+    <section>
+      <Task17/>
     </section>
   </main>
 </template>
