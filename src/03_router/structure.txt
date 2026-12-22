@@ -1,0 +1,45 @@
+src/
+├── router/
+└── index.js              ← Здесь создадим роутер
+├── views/
+│   ├── HomeView.vue      ← Главная страница
+│   └── AboutView.vue     ← Страница "О нас"
+├── App.vue               ← Главный компонент
+└── main.js               ← Точка входа
+
+
+
+---------------------------------------- 
+
+
+
+src/
+├── api/                    ← API-запросы (axios, fetch)
+│   ├── user.js
+│   └── products.js
+├── assets/                 ← Статика (картинки, шрифты)
+├── components/             ← Переиспользуемые компоненты
+│   ├── ui/                 ← UI-kit (кнопки, инпуты)
+│   │   ├── BaseButton.vue
+│   │   └── BaseInput.vue
+│   └── business/           ← Бизнес-компоненты
+│       ├── ProductCard.vue
+│       └── UserAvatar.vue
+├── composables/            ← Переиспользуемая логика
+│   ├── useAuth.js
+│   └── useCart.js
+├── router/                 ← Роутинг
+│   ├── index.js            ← Главный роутер
+│   └── guards.js           ← Navigation guards
+├── stores/                 ← Pinia stores
+│   ├── user.js
+│   └── cart.js
+├── views/                  ← Страницы (routes)
+│   ├── HomeView.vue
+│   ├── AboutView.vue
+│   └── dashboard/          ← Группировка по фичам
+│       ├── DashboardView.vue
+│       └── SettingsView.vue
+├── utils/                  ← Утилиты (форматирование, валидация)
+├── App.vue
+└── main.js
