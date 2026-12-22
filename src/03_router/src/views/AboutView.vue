@@ -9,7 +9,7 @@
   <ContactBlock />
   <FeaturesList />
 
-  <router-link to="/">Main page</router-link>
+  <router-link :to="{ name: 'home' }">Main page</router-link>
 </template>
 
 <style scoped>

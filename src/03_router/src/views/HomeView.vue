@@ -7,10 +7,10 @@
 
   <nav>
     <router-link to="/">Главная</router-link> |
-    <router-link to="/about">О нас</router-link>
+    <router-link :to="{ name: 'about' }">О нас</router-link>
   </nav>
 
-  <router-link to="/about">About us</router-link>
+  <router-link :to="{ name: 'about' }">About us</router-link>
 </template>
 
 <style scoped>
