@@ -1,10 +1,14 @@
 <script setup>
-
+  import Header from './03_router/src/components/Header.vue';
+  import Footer from './03_router/src/components/Footer.vue';
 </script>
 
 <template>
-  <h2 style="color: blue;">👑 Я Шапка. Я не перезагружаюсь!</h2>
+  <Header />
+
   <router-view></router-view>
+  
+  <Footer />
 </template>
 
 <style scoped>
