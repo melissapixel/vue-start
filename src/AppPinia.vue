@@ -1,0 +1,9 @@
+<script setup>
+import { useTestStore } from './04_pinia/stores/test'
+
+const testStore = useTestStore()
+</script>
+
+<template>
+  <h1>{{ testStore.message }}</h1>
+</template>

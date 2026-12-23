@@ -1,9 +1,13 @@
 import { createApp } from 'vue'
-import App from './AppRouter.vue'
-import router from './index.js' // <-- Импортируем наш роутер из файла выше
+import { createPinia } from 'pinia'
+
+import App from './AppPinia.vue'
+import router from './04_pinia/index.js'
 
 const app = createApp(App)
+const pinia = createPinia()
 
 app.use(router) // <-- Подключаем роутер к приложению!
+app.use(pinia)
 
 app.mount('#app')
