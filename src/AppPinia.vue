@@ -1,7 +1,7 @@
 <script setup>
-import { useTestStore } from './04_pinia/stores/test'
+// import { useTestStore } from './04_pinia/profile/stores/test'
 
-const testStore = useTestStore()
+// const testStore = useTestStore()
 </script>
 
 <template>
