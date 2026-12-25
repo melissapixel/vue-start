@@ -5,5 +5,6 @@ const testStore = useTestStore()
 </script>
 
 <template>
-  <h1>{{ testStore.message }}</h1>
+  <router-view></router-view>
+  <!-- <h1>{{ testStore.message }}</h1> -->
 </template>
