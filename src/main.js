@@ -2,7 +2,7 @@ import { createApp } from 'vue'
 import { createPinia } from 'pinia'
 
 import App from './AppPinia.vue'
-import router from './04_pinia/index.js'
+import router from './04_pinia/tasks/index.js'
 
 const app = createApp(App)
 const pinia = createPinia()
