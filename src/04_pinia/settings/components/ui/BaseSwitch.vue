@@ -1,5 +1,6 @@
 <script setup>
   const props = defineProps(['title'])
+  const model = defineModel()
 </script>
 
 <template>
@@ -9,6 +10,7 @@
       type="checkbox" 
       role="switch" 
       class="switch-input"
+      v-model="model"
     >
     <span class="switch-slider" aria-hidden="true"></span>
   </label>

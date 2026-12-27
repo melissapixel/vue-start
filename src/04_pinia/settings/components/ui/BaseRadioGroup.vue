@@ -1,5 +1,6 @@
 <script setup>
   const props = defineProps(['title', 'name', 'arrayOfValues'])
+  const model = defineModel()
 </script>
 
 
@@ -10,8 +11,9 @@
     <label>
         <input 
           type="radio" 
-          :value="item.label" 
-          :name="name" 
+          :value="item.value" 
+          :name="name"
+          v-model="model" 
         >
         {{ item.label }}
     </label>
