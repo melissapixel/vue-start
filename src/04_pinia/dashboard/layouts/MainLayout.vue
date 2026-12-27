@@ -1,7 +1,17 @@
 <script setup>
   import { useLayoutStore } from '../stores/useLayoutStore';
   const layoutStore = useLayoutStore();
-  
+
+  import { useAuthStore } from '../stores/useAuthStore';
+  const authStore = useAuthStore()
+
+  import { useRouter } from 'vue-router'
+  const router = useRouter()
+
+  function handlerLogOut() {
+    authStore.logOut()
+    router.push('/login')
+  }
 </script>
 
 <template>
@@ -9,7 +19,7 @@
     <header>
       <h1>Logo</h1>
       <span>Name of User</span>
-      <button>Log out</button>
+      <button @click="handlerLogOut">Log out</button>
     </header>
     <div class="layout-container">
       <nav>
