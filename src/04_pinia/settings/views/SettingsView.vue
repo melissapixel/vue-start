@@ -14,23 +14,29 @@
   import { useSettingsStore } from '../stores/useSettingsStore.js';
   const settingsStore = useSettingsStore()
 
-                    watch(
-                      [
-                        () => settingsStore.theme,
-                        () => settingsStore.language,
-                        () => settingsStore.fontSize,
-                        () => settingsStore.notificationsEnabled
-                      ],
-                      ([newTheme, newLang, newFontSize, newNotifications], [oldTheme, oldLang, oldFontSize, oldNotifications]) => {
-                        console.log('Настройки изменились:', {
-                          theme: newTheme,
-                          language: newLang,
-                          fontSize: newFontSize,
-                          notifications: newNotifications
-                        });
-                        // Ваша логика (например, сохранение в localStorage)
-                      }
-                    );
+
+  watch(
+    () => settingsStore.theme,
+    (newTheme) => {
+      if (newTheme === 'dark') {
+        document.body.classList.add('dark')
+      } else {
+        document.body.classList.remove('dark')
+      }
+    },
+    { immediate: true }
+  )
+
+  watch(
+    () => settingsStore.fontSize,
+    (newSize) => {
+      // Удаляем старые классы font-small, font-medium, font-large
+      document.body.classList.remove('font-small', 'font-medium', 'font-large')
+      // Добавляем новый
+      document.body.classList.add(`font-${newSize}`)
+    },
+    { immediate: true }
+  )
   
 </script>
 
@@ -51,7 +57,20 @@
   </div>
 </template>
 
-<style  scoped>
+<style>
+  body.dark {
+    background-color: #1a1a1a;
+    color: #ffffff;
+  }
+  body.font-small {
+    font-size: 14px;
+  }
+  body.font-medium {
+    font-size: 16px;
+  }
+  body.font-large {
+    font-size: 19px;
+  }
   .block {
     display: flex;
     flex-direction: column;
