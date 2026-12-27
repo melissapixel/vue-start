@@ -1,5 +1,5 @@
 import { defineStore } from 'pinia'
-import { ref, computed } from 'vue'
+import { ref } from 'vue'
 
 export const useSettingsStore = defineStore('settings', () => {
   // default value
@@ -16,4 +16,8 @@ export const useSettingsStore = defineStore('settings', () => {
   }
 
   return { theme, language, fontSize, notificationsEnabled, resetToDefaults }
+}, {
+  persist: {
+    key: 'app-settings'
+  }
 })
