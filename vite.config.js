@@ -19,7 +19,7 @@ export default defineConfig({
     preprocessorOptions: {
       scss: {
         additionalData: `
-          @use "@/05_styles/tasks/styles/variables" as *;
+          @use "@/05_styles/biography/styles/variables" as *;
         `
       }
     }
