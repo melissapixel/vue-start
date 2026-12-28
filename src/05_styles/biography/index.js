@@ -1,11 +1,11 @@
 import { createRouter, createWebHistory } from 'vue-router'
 
 
-import TaskView from './views/page.vue'
+import HomeView from './views/HomeView.vue'
 
 // 1. Сначала объявляем массив маршрутов
 const routes = [
-  { path: '/', name: 'home', component: TaskView },
+  { path: '/', name: 'home', component: HomeView },
 ]
 
 // 2. Потом создаем роутер
