@@ -3,7 +3,7 @@
 </script>
 
 <template>
-  <section>
+  <section id="childhood">
     <h3 class="section__title">📖 Childhood</h3>
     <div class="section__text">
       <p>С самого детства Рорк начал зарабатывать на жизнь самостоятельно, устроившись простым рабочим на стройки.</p>

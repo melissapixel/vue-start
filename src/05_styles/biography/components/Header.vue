@@ -2,10 +2,12 @@
   <header>
     <h1>📋 Todo App</h1>
     <nav>
-      <a href="">[ Главная ]</a>
-      <a href="">[ Статистика ]</a>
+      <router-link to="#childhood">Детство</router-link>
+      <router-link to="#dreams">Dreams</router-link>
+      <router-link to="#family">family</router-link>
+      <router-link to="#work">Work</router-link>
+      <router-link to="#final">final</router-link>
     </nav>
-    <div><p>Theme</p></div>
   </header>
 </template>
 
