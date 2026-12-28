@@ -15,6 +15,15 @@ export default defineConfig({
       '@': fileURLToPath(new URL('./src', import.meta.url)),
     },
   },
+  css: {
+    preprocessorOptions: {
+      scss: {
+        additionalData: `
+          @use "@/05_styles/tasks/styles/variables" as *;
+        `
+      }
+    }
+  },
   // 👇 ДОБАВЛЯЕМ ЭТОТ БЛОК ДЛЯ DOCKER 👇
   server: {
     host: true, // Разрешаем принимать запросы извне контейнера
