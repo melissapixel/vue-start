@@ -3,7 +3,7 @@ import { createPinia } from 'pinia'
 import piniaPluginPersistedstate from 'pinia-plugin-persistedstate'
 
 import App from './AppPinia.vue'
-import router from './05_styles/biography/index.js'
+import router from './05_styles/news/index.js'
 
 const app = createApp(App)
 const pinia = createPinia()
