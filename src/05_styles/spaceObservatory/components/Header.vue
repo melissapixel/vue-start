@@ -1,14 +1,15 @@
 <script setup>
-
+  import { usePlanetsStore } from '../stores/usePlanetsStore';
+  const PlanetsStore = usePlanetsStore()
 </script>
 
 <template>
   <header class="glass-panel">
     <h1 class="title">🪐 Обсерватория</h1>
     <nav>
-      <a href="">[Все]</a>
-      <a href="">[Газовые]</a>
-      <a href="">[Каменные]</a>
+      <button @click="PlanetsStore.filter = 'all'">[Все]</button>
+      <button @click="PlanetsStore.filter = 'gas'">[Газовые]</button>
+      <button @click="PlanetsStore.filter = 'rocky'">[Каменные]</button>
     </nav>
   </header>
 </template>
