@@ -7,7 +7,10 @@
 
 <template>
   <Header />
-  <ul class="cards ">
+
+  <RouterLink :to="{ name: 'home' }">Back</RouterLink>
+
+  <ul class="cards">
     <li v-for="planet in usePlanets.planets" class="card glass-panel">
       <p class="planet-name">{{ planet.name }}</p>
       <img :src="planet.image" :alt="planet.name">
