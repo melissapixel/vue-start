@@ -11,13 +11,15 @@
   <RouterLink :to="{ name: 'home' }">Back</RouterLink>
 
   <ul class="cards">
-    <li v-for="planet in usePlanets.filteredPlanets" class="card glass-panel">
+    <TransitionGroup name="list">
+    <li v-for="planet in usePlanets.filteredPlanets" :key="planet.id" class="card glass-panel">
       <p class="planet-name">{{ planet.name }}</p>
       <img :src="planet.image" :alt="planet.name">
       <p class="small-text">{{ planet.type }}</p>
       <p>{{ planet.description }}</p>
       <p class="small-text">{{ planet.distance }} млн км</p>
     </li>
+    </TransitionGroup>
   </ul>
 </template>
 
@@ -55,4 +57,20 @@
       grid-template-columns: 1fr;
     }
   }
+
+.list-move,
+.list-enter-active,
+.list-leave-active {
+  transition: all 0.3s ease;
+}
+
+.list-enter-from,
+.list-leave-to {
+  opacity: 0;
+  transform: translateX(20px);
+}
+
+.list-leave-active {
+  position: absolute;
+}
 </style>
