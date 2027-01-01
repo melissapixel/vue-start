@@ -2,8 +2,8 @@ import { createRouter, createWebHistory } from 'vue-router'
 
 import DashboardLayout from './views/DashboardLayout.vue'
 import OverviewPage from './views/OverviewPage.vue'
-
-
+import AnalyticsPage from './views/AnalyticsPage.vue'
+import ReportsPage from './views/ReportsPage.vue'
 
 // 1. Сначала объявляем массив маршрутов
 const routes = [
@@ -13,17 +13,20 @@ const routes = [
     component: DashboardLayout,
     children: [
       {
-        // Renders at /dashboard
         path: '',
         name: 'dashboard-home',
         component: OverviewPage,
       },
-      // {
-        // Renders at /dashboard/profile
-      //   path: 'profile',
-      //   name: 'dashboard-profile',
-      //   component: DashboardProfile,
-      // },
+      {
+        path: 'analitic',
+        name: 'dashboard-analitic',
+        component: AnalyticsPage,
+      },
+      {
+        path: 'report',
+        name: 'dashboard-report',
+        component: ReportsPage,
+      },
     ],
   },
 ]

@@ -8,8 +8,8 @@
   <aside>
     <div class="links">
       <RouterLink :to="{ name: 'dashboard-home' }">Обзор</RouterLink>
-      <p>📈 Аналитика </p>
-      <p>📄 Отчеты</p>
+      <RouterLink :to="{ name: 'dashboard-analitic' }">📈 Аналитика</RouterLink>
+      <RouterLink :to="{ name: 'dashboard-analitic' }">📄 Отчеты</RouterLink>
     </div>
 
     <span @click="useSidebar.openSidebar">{{ useSidebar.isSidebarOpen ? '[⛌ Закрыть]' :  '≡' }}</span>
