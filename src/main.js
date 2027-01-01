@@ -2,10 +2,11 @@ import { createApp } from 'vue'
 import { createPinia } from 'pinia'
 import piniaPluginPersistedstate from 'pinia-plugin-persistedstate'
 
-import App from './AppPinia.vue'
-import router from './05_styles/spaceObservatory/index.js'
+import App from './05_styles/dashboard/App.vue'
 
-import './05_styles/spaceObservatory/assets/style/main.scss'
+import router from './05_styles/dashboard/index.js'
+
+import './05_styles/dashboard/assets/style/main.scss'
 
 const app = createApp(App)
 const pinia = createPinia()

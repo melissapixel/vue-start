@@ -1,0 +1,293 @@
+/* ============================================
+   🎬 VUE TRANSITIONS LIBRARY
+   Готовые анимации для <Transition> и <TransitionGroup>
+   ============================================ */
+
+/* --------------------------------------------
+   🌫️ FADE (плавное появление/исчезновение)
+   Используется: модалки, дропдауны, тосты
+   -------------------------------------------- */
+.fade-enter-active,
+.fade-leave-active {
+  transition: opacity 0.3s ease;
+}
+
+.fade-enter-from,
+.fade-leave-to {
+  opacity: 0;
+}
+
+/* --------------------------------------------
+   📐 SLIDE (выезд сбоку)
+   Используется: сайдбары, панели, меню
+   -------------------------------------------- */
+
+/* Slide Left (слева направо) */
+.slide-left-enter-active,
+.slide-left-leave-active {
+  transition: transform 0.3s ease;
+}
+
+.slide-left-enter-from,
+.slide-left-leave-to {
+  transform: translateX(-100%);
+}
+
+/* Slide Right (справа налево) */
+.slide-right-enter-active,
+.slide-right-leave-active {
+  transition: transform 0.3s ease;
+}
+
+.slide-right-enter-from,
+.slide-right-leave-to {
+  transform: translateX(100%);
+}
+
+/* Slide Up (снизу вверх) */
+.slide-up-enter-active,
+.slide-up-leave-active {
+  transition: transform 0.3s ease;
+}
+
+.slide-up-enter-from,
+.slide-up-leave-to {
+  transform: translateY(100%);
+}
+
+/* Slide Down (сверху вниз) */
+.slide-down-enter-active,
+.slide-down-leave-active {
+  transition: transform 0.3s ease;
+}
+
+.slide-down-enter-from,
+.slide-down-leave-to {
+  transform: translateY(-100%);
+}
+
+/* --------------------------------------------
+   🌊 SLIDE-FADE (выезд + проявление)
+   Используется: страницы, карточки, уведомления
+   Самое популярное комбо!
+   -------------------------------------------- */
+
+/* Slide-Fade Left */
+.slide-fade-left-enter-active,
+.slide-fade-left-leave-active {
+  transition: all 0.3s ease;
+}
+
+.slide-fade-left-enter-from {
+  opacity: 0;
+  transform: translateX(-30px);
+}
+
+.slide-fade-left-leave-to {
+  opacity: 0;
+  transform: translateX(30px);
+}
+
+/* Slide-Fade Right */
+.slide-fade-right-enter-active,
+.slide-fade-right-leave-active {
+  transition: all 0.3s ease;
+}
+
+.slide-fade-right-enter-from {
+  opacity: 0;
+  transform: translateX(30px);
+}
+
+.slide-fade-right-leave-to {
+  opacity: 0;
+  transform: translateX(-30px);
+}
+
+/* Slide-Fade Up (для тостов, модалок) */
+.slide-fade-up-enter-active,
+.slide-fade-up-leave-active {
+  transition: all 0.3s ease;
+}
+
+.slide-fade-up-enter-from {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.slide-fade-up-leave-to {
+  opacity: 0;
+  transform: translateY(-20px);
+}
+
+/* Slide-Fade Down */
+.slide-fade-down-enter-active,
+.slide-fade-down-leave-active {
+  transition: all 0.3s ease;
+}
+
+.slide-fade-down-enter-from {
+  opacity: 0;
+  transform: translateY(-20px);
+}
+
+.slide-fade-down-leave-to {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+/* --------------------------------------------
+   🔍 ZOOM (увеличение/уменьшение)
+   Используется: модалки, попапы, карточки
+   -------------------------------------------- */
+.zoom-enter-active,
+.zoom-leave-active {
+  transition: all 0.3s ease;
+}
+
+.zoom-enter-from,
+.zoom-leave-to {
+  opacity: 0;
+  transform: scale(0.8);
+}
+
+/* --------------------------------------------
+   📏 SCALE (только масштаб, без opacity)
+   Используется: кнопки, иконки, бейджи
+   -------------------------------------------- */
+.scale-enter-active,
+.scale-leave-active {
+  transition: transform 0.2s ease;
+}
+
+.scale-enter-from,
+.scale-leave-to {
+  transform: scale(0);
+}
+
+/* --------------------------------------------
+   🔄 FLIP (переворот)
+   Используется: карточки, flip-эффекты
+   -------------------------------------------- */
+.flip-enter-active,
+.flip-leave-active {
+  transition: all 0.4s ease;
+}
+
+.flip-enter-from {
+  opacity: 0;
+  transform: rotateY(-90deg);
+}
+
+.flip-leave-to {
+  opacity: 0;
+  transform: rotateY(90deg);
+}
+
+/* --------------------------------------------
+   🎯 ROTATE (вращение)
+   Используется: иконки, лоадеры
+   -------------------------------------------- */
+.rotate-enter-active,
+.rotate-leave-active {
+  transition: all 0.4s ease;
+}
+
+.rotate-enter-from {
+  opacity: 0;
+  transform: rotate(-180deg) scale(0);
+}
+
+.rotate-leave-to {
+  opacity: 0;
+  transform: rotate(180deg) scale(0);
+}
+
+/* --------------------------------------------
+   🏀 BOUNCE (прыжок)
+   Используется: уведомления, бейджи, акценты
+   -------------------------------------------- */
+.bounce-enter-active {
+  animation: bounce-in 0.5s;
+}
+
+.bounce-leave-active {
+  animation: bounce-in 0.5s reverse;
+}
+
+@keyframes bounce-in {
+  0% {
+    transform: scale(0);
+  }
+  50% {
+    transform: scale(1.25);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* --------------------------------------------
+   📋 LIST (для TransitionGroup)
+   Используется: списки, таблицы, карточки
+   -------------------------------------------- */
+.list-enter-active,
+.list-leave-active {
+  transition: all 0.4s ease;
+}
+
+.list-enter-from {
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+.list-leave-to {
+  opacity: 0;
+  transform: translateY(-30px);
+}
+
+/* ВАЖНО: для плавного сдвига элементов */
+.list-move {
+  transition: transform 0.4s ease;
+}
+
+/* --------------------------------------------
+   📄 PAGE (для роутеров)
+   Используется: переходы между страницами
+   -------------------------------------------- */
+.page-enter-active,
+.page-leave-active {
+  transition: all 0.4s ease;
+}
+
+.page-enter-from {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.page-leave-to {
+  opacity: 0;
+  transform: translateY(-20px);
+}
+
+/* --------------------------------------------
+   ⚡ EXPAND (раскрытие)
+   Используется: аккордеоны, дропдауны
+   -------------------------------------------- */
+.expand-enter-active,
+.expand-leave-active {
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+.expand-enter-from,
+.expand-leave-to {
+  max-height: 0;
+  opacity: 0;
+}
+
+.expand-enter-to,
+.expand-leave-from {
+  max-height: 500px; /* подстрой под свой контент */
+  opacity: 1;
+}
