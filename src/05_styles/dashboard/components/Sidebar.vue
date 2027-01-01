@@ -9,15 +9,21 @@
     <div class="links">
       <RouterLink :to="{ name: 'dashboard-home' }">
         <span class="icon">📊 </span>
-        <p :class="{ close: !useSidebar.isSidebarOpen }">Обзор</p>
+        <Transition name="slide-left">
+          <p v-if="useSidebar.isSidebarOpen">Обзор</p>
+        </Transition>
       </RouterLink>
       <RouterLink :to="{ name: 'dashboard-analitic' }">
         <span class="icon">📈</span>
-        <p :class="{ close: !useSidebar.isSidebarOpen }">Аналитика</p>
+        <Transition name="slide-left">
+          <p v-if="useSidebar.isSidebarOpen">Аналитика</p>
+        </Transition>
       </RouterLink>
       <RouterLink :to="{ name: 'dashboard-analitic' }">
         <span class="icon">📄 </span>
-        <p :class="{ close: !useSidebar.isSidebarOpen }">Отчеты</p>
+        <Transition name="slide-left">
+          <p v-if="useSidebar.isSidebarOpen">Отчеты</p>
+        </Transition>
       </RouterLink>
     </div>
 
@@ -40,9 +46,7 @@
 
     a {
       display: flex;
-      .close {
-        display: none;
-      }
+      gap: 20px;
     }
   }
 </style>
