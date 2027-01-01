@@ -8,7 +8,9 @@
   <main class="container">
     <Sidebar />
     <div class="content">
-      <router-view />
+      <Transition name="slide-fade-left">
+        <router-view />
+      </Transition>
     </div>
   </main>
 </template>
