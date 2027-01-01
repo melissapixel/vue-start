@@ -7,9 +7,18 @@
 <template>
   <aside>
     <div class="links">
-      <RouterLink :to="{ name: 'dashboard-home' }">Обзор</RouterLink>
-      <RouterLink :to="{ name: 'dashboard-analitic' }">📈 Аналитика</RouterLink>
-      <RouterLink :to="{ name: 'dashboard-analitic' }">📄 Отчеты</RouterLink>
+      <RouterLink :to="{ name: 'dashboard-home' }">
+        <span class="icon">📊 </span>
+        <p :class="{ close: !useSidebar.isSidebarOpen }">Обзор</p>
+      </RouterLink>
+      <RouterLink :to="{ name: 'dashboard-analitic' }">
+        <span class="icon">📈</span>
+        <p :class="{ close: !useSidebar.isSidebarOpen }">Аналитика</p>
+      </RouterLink>
+      <RouterLink :to="{ name: 'dashboard-analitic' }">
+        <span class="icon">📄 </span>
+        <p :class="{ close: !useSidebar.isSidebarOpen }">Отчеты</p>
+      </RouterLink>
     </div>
 
     <span @click="useSidebar.openSidebar">{{ useSidebar.isSidebarOpen ? '[⛌ Закрыть]' :  '≡' }}</span>
@@ -28,5 +37,12 @@
     display: flex;
     margin-bottom: 20px;
     justify-content: space-between;
+
+    a {
+      display: flex;
+      .close {
+        display: none;
+      }
+    }
   }
 </style>
