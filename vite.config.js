@@ -14,10 +14,13 @@ export default defineConfig({
     vue(),
     vueDevTools(),
     AutoImport({
+      imports: ['vue', 'vue-router', 'pinia'], // <-- ВАЖНО: явно указываем, что импортировать
       resolvers: [ElementPlusResolver()],
+      dts: 'auto-imports.d.ts', // <-- Генерируем файл типов
     }),
     Components({
       resolvers: [ElementPlusResolver()],
+      dts: 'components.d.ts', // <-- Генерируем файл типов
     }),
   ],
   resolve: {
